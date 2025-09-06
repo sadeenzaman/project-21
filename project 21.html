@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    
+    <p>Sum of arguments and Maths objects </p>
+    <p id="demo"></p>
+<script>
+
+    for(i = 0; i < arguments.lenght; i++){
+        sum += arguments[i];
+    }
+    return sum;
+    }
+
+    document.getElementById("demo").innerHtml = sumAll(1 ,123, 500, 115, 44, 88);
+
+    var value = Math.Sin(45);
+    document.write("Sin 45 is : " + value + "<br>");
+    var value1 = Math.Cos(45);
+    document.write("Cos 45 is : " + value1 + "<br>");
+    var value2 = Math.sin(45);
+    document.write("Tan 45 is : " + value2 + "<br>");
+    
+</script>
+
+</body>
+    
+</html>
